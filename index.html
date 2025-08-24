@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Мессенджер</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>Мессенджер</header>
+
+  <!-- Экран авторизации -->
+  <div id="auth">
+    <form id="auth-form">
+      <h3>Вход / Регистрация</h3>
+      <input type="email" id="email" placeholder="Email" required />
+      <input type="password" id="password" placeholder="Пароль" required />
+      <button type="submit">Войти</button>
+    </form>
+  </div>
+
+  <!-- Экран чата -->
+  <div id="chat-screen">
+    <div id="chat"></div>
+    <div id="input-area">
+      <input type="text" id="message-input" placeholder="Введите сообщение..." />
+      <button id="send-btn">➤</button>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
